@@ -35,7 +35,7 @@
  ],
  "auctions_error": null,
  "failed": [],
- "generated": "2026-12-18T17:27:09Z",
+ "generated": "2026-12-19T01:31:02Z",
  "indicators": {
   "basis": {
    "asof": "2025-09-30",
@@ -53,56 +53,56 @@
   },
   "brent": {
    "asof": "2026-12-15",
-   "fetched": "2026-12-18T17:27:09Z",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "FRED DCOILBRENTEU (Brent spot, EIA)",
    "stale": false,
    "value": 83.33
   },
   "corr": {
-   "asof": "2026-12-16",
-   "fetched": "2026-12-18T17:27:09Z",
+   "asof": "2026-12-17",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "FRED SP500 and DGS10, 21-day correlation (sign flipped)",
    "stale": false,
-   "value": -0.47
+   "value": -0.54
   },
   "cot": {
-   "asof": "2026-12-14",
-   "fetched": "2026-12-18T17:27:09Z",
+   "asof": "2026-12-16",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "CFTC Traders in Financial Futures, futures only",
    "stale": false,
-   "value": 864
+   "value": 883
   },
   "cpi": {
    "asof": "2026-11-01",
-   "fetched": "2026-12-18T17:27:09Z",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "FRED CPIAUCNS (CPI-U, not seasonally adjusted), 12-month change",
    "stale": false,
    "value": 3.7
   },
   "diesel": {
    "asof": "2026-12-14",
-   "fetched": "2026-12-18T17:27:09Z",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "FRED GASDESW (US on-highway diesel, EIA weekly)",
    "stale": false,
    "value": 5.01
   },
   "dxy": {
-   "asof": "2026-12-17",
-   "fetched": "2026-12-18T17:27:09Z",
+   "asof": "2026-12-18",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "Computed from Twelve Data FX closes using the ICE DXY formula",
    "stale": false,
-   "value": 106.04
+   "value": 106.29
   },
   "ff": {
    "asof": "2026-12-18",
-   "fetched": "2026-12-18T17:27:09Z",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "FRED DFEDTARU (fed funds target, upper bound)",
    "stale": false,
    "value": 4.25
   },
   "jgb10": {
    "asof": "2026-12-17",
-   "fetched": "2026-12-18T17:27:09Z",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "Japan Ministry of Finance JGB yields",
    "stale": false,
    "value": 2.7
@@ -116,25 +116,25 @@
   },
   "pce": {
    "asof": "2026-10-01",
-   "fetched": "2026-12-18T17:27:09Z",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "FRED PCEPILFE (core PCE price index), 12-month change",
    "stale": false,
    "value": 3.3
   },
   "spx": {
    "asof": "2026-12-17",
-   "fetched": "2026-12-18T17:27:09Z",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "FRED SP500 (S&P 500 close)",
    "stale": false,
    "value": 7196.6
   },
   "srf": {
-   "asof": "2026-12-17",
-   "fetched": "2026-12-18T17:27:09Z",
+   "asof": "2026-12-18",
+   "fetched": "2026-12-19T01:31:02Z",
    "ops": 2,
    "source": "NY Fed repo operation results (SRF)",
    "stale": false,
-   "value": 0
+   "value": 1
   },
   "tail10": {
    "asof": "2026-09-09",
@@ -152,49 +152,49 @@
   },
   "tp10": {
    "asof": "2026-12-17",
-   "fetched": "2026-12-18T17:27:09Z",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "NY Fed ACM term premia (ACMTP10)",
    "stale": false,
    "value": 65
   },
   "usdjpy": {
-   "asof": "2026-12-17",
-   "fetched": "2026-12-18T17:27:09Z",
+   "asof": "2026-12-18",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "Twelve Data USD/JPY daily close",
    "stale": false,
-   "value": 161.46
+   "value": 161.67
   },
   "ust10": {
-   "asof": "2026-12-17",
-   "fetched": "2026-12-18T17:27:09Z",
+   "asof": "2026-12-18",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "U.S. Treasury daily par yield curve",
    "stale": false,
-   "value": 4.99
+   "value": 4.98
   },
   "ust2": {
-   "asof": "2026-12-17",
-   "fetched": "2026-12-18T17:27:09Z",
+   "asof": "2026-12-18",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "U.S. Treasury daily par yield curve",
    "stale": false,
    "value": 4.81
   },
   "ust30": {
-   "asof": "2026-12-17",
-   "fetched": "2026-12-18T17:27:09Z",
+   "asof": "2026-12-18",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "U.S. Treasury daily par yield curve",
    "stale": false,
-   "value": 5.38
+   "value": 5.37
   },
   "vix": {
    "asof": "2026-12-17",
-   "fetched": "2026-12-18T17:27:09Z",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "Cboe VIX daily history",
    "stale": false,
    "value": 20.38
   },
   "wti": {
    "asof": "2026-12-15",
-   "fetched": "2026-12-18T17:27:09Z",
+   "fetched": "2026-12-19T01:31:02Z",
    "source": "FRED DCOILWTICO (WTI spot, Cushing, EIA)",
    "stale": false,
    "value": 77.73
